@@ -1,0 +1,44 @@
+# Sendwich
+
+> Sendwich regelt de lunch op school, op het werk en in openbare diensten. Iedereen bestelt en betaalt zelf in de app, de leverancier krijgt één lijst en levert alles samen.
+
+Kernboodschap: Individueel bestellen en betalen, gebundelde levering.
+
+## Hoe het werkt
+
+1. **Bestellen en betalen**: Elke gebruiker bestelt en betaalt zijn gerecht digitaal via de Sendwich-app. Voor vandaag of dagen vooraf.
+2. **Eén lijst voor de leverancier**: Na het afsluituur ontvangt de leverancier automatisch één lijst: alle individuele bestellingen, gebundeld per organisatie.
+3. **Opvolgen**: De organisatie kan alles opvolgen en instellen via het beheerdersprofiel, als ze dat wil.
+4. **Eén levering**: De leverancier levert op het leveringsuur alles samen in één zak op de afgesproken plaats. Gebruikers halen er hun lunch af.
+
+## Voor wie
+
+- [Kleuter- of basisschool](https://www.sendwich.be/kleuter-en-basisschool.html): Ouders kiezen de warme maaltijden per maand via Sendwich en betalen vooraf. De school volgt alles op, de cateraar ontvangt de aantallen.
+- [Secundaire school](https://www.sendwich.be/secundaire-school.html): Leerlingen bestellen en betalen hun broodje of warme maaltijd met één app. De school krijgt overzicht per klas, de leverancier correcte aantallen.
+- [Hoger onderwijs](https://www.sendwich.be/hoger-onderwijs.html): Studenten bestellen hun lunch op de gsm bij de zaak of cateraar waar de campus mee samenwerkt. Eén levering, op een vast uur en een vaste plaats.
+- [Bedrijf](https://www.sendwich.be/bedrijven.html): Medewerkers bestellen hun lunch bij lokale leveranciers via één app. Bestellen, betalen en leveren geregeld, zonder eigen keuken.
+- [Openbare dienst](https://www.sendwich.be/openbare-diensten.html): Collega's in openbare diensten bestellen elk hun lunch bij een zaak in de buurt. Sendwich bundelt alles in één levering, zonder kost voor de dienst.
+- [Opleidingen en sessies](https://www.sendwich.be/opleidingen-en-sessies.html): Deelnemers aan een opleiding, studiedag of seminarie scannen een QR-code en kiezen zelf hun lunch, zonder app of account.
+- [Leverancier](https://www.sendwich.be/leveranciers.html): Broodjeszaken, traiteurs en cateraars krijgen via Sendwich één gebundelde bestellijst per klant op het afsluituur. Bereiden op bestelling, gedaan met overschotten en tekorten.
+
+## Talen
+
+- [Nederlands](https://www.sendwich.be/)
+- [Français](https://www.sendwich.be/fr/)
+- [English](https://www.sendwich.be/en/)
+
+## Meer
+
+- [Veelgestelde vragen](https://www.sendwich.be/faq.html)
+- [Contact](https://www.sendwich.be/contact.html)
+- [Ons verhaal](https://www.sendwich.be/ons-verhaal.html): hoe Sendwich ontstond.
+- [Nieuws](https://www.sendwich.be/nieuws.html): pers en updates.
+- [Privacy](https://www.sendwich.be/privacy.html)
+- [Sendwich-app](https://go.sendwich.be): bestellen en betalen in de browser op gsm, tablet of pc, niets te installeren.
+
+## Contact
+
+- E-mail: info@sendwich.be
+- Telefoon (Nederlands): +32 468 26 09 90
+- Telefoon (Frans): +32 475 27 28 24
+- Ondernemingsnummer: BE 0732.932.196
